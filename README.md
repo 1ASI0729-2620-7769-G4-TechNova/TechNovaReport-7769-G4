@@ -5488,11 +5488,11 @@ Entrevistador: Enrique Manuel Mantilla Maldonado
 
 **Resumen descriptivo:**
 <div align="justify">
-  Aqui ponen el resumen
+  Isabella Orrego es dueña de una lavanderia local. Luego de mostrarle la app se ve interesada en probar el aplicativo para mejorar los registros de sus pedidos y mantener ordenada la informacion de sus clientes, ya que actualmente tiene problemas con los registros puesto que usa su libreta para anotar todo y aveces se le olvidan algunos pendientes o se le pasa algun detalle que menciona el cliente. Ademas, sobre el aplicativo nos menciona que el apartado de pesaje y comentarios es intuitiva y facil de entender, mientras que el apartado de deliveries necesita algunos ajustes para que sea algo mas sencilla de usar. Aun asi, ella esta motivada por probar el aplicativo y ver como el aplicativo puede mejorar su negocio. 
 </div>
 <br>
 <p align="center">
-  <img src="assets/" alt="Entrevista de validacion de Isabella Orrego" width="500"/>
+  <img src="assets/Chapter5/interview/technova_validation_isabella.png" alt="Entrevista de validacion de Isabella Orrego" width="500"/>
   <br/><i>Segmento 1: Entrevista de Isabella Orrego</i>
 </p>
 
