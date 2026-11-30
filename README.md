@@ -5530,17 +5530,17 @@ Entrevistador: Jude Hermoza Quispe
 
 - **Nombre:** Nataly
 - **Apellidos:** Sandoval
-- **Edad:** 20 años
-- **Distrito:** San Martín
-- **Timing:** 
+- **Edad:** 22 años
+- **Distrito:** Punta Hermosa
+- **Timing:** 00:00 – 17:45 ([video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318220_upc_edu_pe/IQC3_CLdg6oST4CuwthUs0v_AdROkuVsX-Slm7EVAFiESSg))
 
 **Resumen descriptivo:**
 <div align="justify">
-  Resumen aqui
+  Nataly Sandoval se encarga de la administración de una lavandería. Hoy recibe los pedidos por WhatsApp, los anota en un cuaderno y luego los pasa a un Excel. Al revisar la landing page entendió que WashTrack le facilitaría registrar clientes, pagos y las prendas que entran y salen. Contó que varios clientes han ido al local a quejarse porque no sabían si su prenda estaba lista: esperan que les avisen por WhatsApp y a veces el aviso se olvida. Por eso consideró que la propuesta responde a problemas reales de su negocio, también en el método de pago, y dijo sentirse motivada a probarla porque la ve como una buena inversión. Durante el recorrido de la aplicación preguntó cómo funcionaba el monitoreo IoT de las lavadoras del plan más alto, y tras la explicación entendió que sirve para prever fallas antes de que retrasen las entregas. Comparado con su forma actual de trabajar, afirmó que registrar pedidos en la aplicación sería más fácil para ella y para los demás trabajadores, y que daría orden a las entregas, porque hoy se les pasan pedidos entre los muchos mensajes de WhatsApp y tienen que avisar a cada cliente uno por uno cuando termina el lavado. Al revisar el detalle del pedido señaló que falta registrar el peso, ya que suelen cobrar por kilo, además de los cuidados especiales de cada prenda. También sugirió escanear las prendas o adjuntar una foto vinculada al cliente, porque una descripción como "camisa azul" puede coincidir con cinco prendas distintas. El registro de un pedido le resultó fácil y solo preguntó si los datos del cliente se ingresarían a mano. Concluyó que la aplicación resuelve su problema principal, que es el seguimiento y el registro de las prendas.
 </div>
 <br>
 <p align="center">
-  <img src="assets" alt="Entrevista de validacion de Nataly Sandoval" width="500"/>
+  <img src="assets/Chapter5/interview/technova_validation_nataly.png" alt="Entrevista de validacion de Nataly Sandoval" width="500"/>
   <br/><i>Segmento 1: Entrevista de Nataly Sandoval</i>
 </p>
 
