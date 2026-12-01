@@ -5401,15 +5401,13 @@ Para este sprint 3 mostraremos nuestras evidencias de colobaracion en el desarro
   <p></p>
 </div>
 
-#### 5.2.1. Sprint 4
-
-### 5.2.4. Sprint 4
+#### 5.2.4. Sprint 4
 
 En esta sección se documenta y evidencia el cierre del ciclo de desarrollo, validación y despliegue correspondiente al **Sprint 4** del proyecto **WashTrack**, realizado por el equipo **TechNova** para la entrega final del curso de **Desarrollo de Aplicaciones Open Source (1ASI0729)**. Bajo el marco de trabajo ágil **Scrum** y la arquitectura orientada al dominio, este último incremento se enfocó en consolidar la integración completa entre la **Landing Page** (HTML5, CSS3 y JavaScript), la **Web Application** (desarrollada en **Angular** y **TypeScript**) y los **RESTful Web Services** (implementados en **Java** y **Spring Boot** con persistencia en **PostgreSQL**), asegurando la coherencia de los *Bounded Contexts*, la integración con servicios externos y el refinamiento de las funcionalidades priorizadas en el *Product Backlog*.
 
 Asimismo, durante este sprint se culminaron las entrevistas de validación, se finalizaron los videos **About-the-Product** y **About-the-Team**, y se actualizó la **Landing Page** con la información vigente del equipo y las nuevas versiones de los videos. Del mismo modo, se verificó y estabilizó el despliegue en producción para corregir las incidencias detectadas en la entrega previa (**AV2**), cuidando el diseño responsivo (*Responsive Design*), la usabilidad y la consistencia visual de la plataforma[cite: 8, 72]. A continuación, se presentan los artefactos de planificación, la matriz de líderes y colaboradores por aspecto, el **Sprint Backlog 4**, así como las evidencias de desarrollo, ejecución, documentación de servicios, despliegue final y los hallazgos de colaboración del equipo en **GitHub**.
 
-##### 5.2.1.1. Sprint Planning 4
+##### 5.2.4.1. Sprint Planning 4
 
 El **Sprint Planning 4** tuvo como finalidad establecer el objetivo del cuarto y último Sprint, organizar las actividades necesarias para consolidar la integración completa entre el frontend web en **Angular** y los servicios RESTful desarrollados en **Java y Spring Boot** de **WashTrack**, así como planificar el cierre de validación, documentación y despliegue final de la plataforma. Para ello, se consideraron los requerimientos pendientes del *Product Backlog* actualizado, los hallazgos de la entrega previa y los *Bounded Contexts* definidos bajo la arquitectura orientada al **Domain-Driven Design - DDD**.
 
@@ -5450,6 +5448,20 @@ Para el Sprint 4 se seleccionaron las User Stories correspondientes a las funcio
 | **US-017** | Gestionar planes de suscripción de la lavandería | Administrar cambios de plan, renovación y alertas de vencimiento de la suscripción del negocio. |
 | **US-012** | Consultar métricas operativas | Exponer cálculos de volumen de pedidos, ingresos por periodo y agrupación de órdenes según estado para el dashboard/reportes. |
 | **US-028** | Exportar pedidos en Excel | Generar y descargar reportes en Excel de los pedidos filtrados por periodo con manejo de periodos sin registros. |
+
+##### 5.2.4.2. Aspect Leaders and Collaborators
+
+En esta sección, se establecen los aspectos clave del *Aspect Leaders and Collaborators* correspondiente al Sprint 4 del proyecto **WashTrack**. Se incluye información como los aspectos técnicos identificados para este sprint (desarrollo del backend en Java con Spring Boot para la API REST y lógica de servidores, configuración y persistencia en bases de datos relacionales con PostgreSQL, implementación y diseño de servicios y repositorios de los Bounded Contexts, coordinación y revisión documental, y apoyo en la integración del backend con el frontend y documentación técnica del sprint), los líderes responsables de cada aspecto (**L**) y los colaboradores que apoyan su desarrollo (**C**). A continuación se presenta el resumen de la distribución de roles por aspecto.
+
+| Team Member | Github Username | Coordinación del equipo y revisión de documento | Desarrollo del backend en Java y Spring Boot para la API REST y lógica de servidores | Configuración de la base de datos relacional y persistencia en PostgreSQL | Implementación y diseño de servicios y repositorios de los Bounded Contexts | Apoyo en la integración del backend con el frontend y documentación técnica del sprint |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| **Hermoza, Jude** | JvnnDev | C | C | L | C | C |
+| **Mantilla, Enrique** | enrique-mantilla | C | L | C | C | C |
+| **Perez, Ariana** | ArianaPerez34 | L | L | C | L | C |
+| **Ramos, Adriana** | adriana832 | C | C | L | C | L |
+| **Linares, Cesar** | Cesar-Linares | C | L | C | C | C |
+
+
 
 ### 5.3. Validation Interviews
 
