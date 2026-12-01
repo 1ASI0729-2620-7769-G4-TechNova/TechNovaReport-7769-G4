@@ -452,6 +452,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <em><b>AV2</b></em><br>
         Participe en las actividades asociadas al desarrollo del backend de WashTrack y a la planificación del Sprint 3 evidencian el cumplimiento continuo de mi criterio de comunicación oral efectiva. Durante el desarrollo de este ciclo, asumí el rol de líder del aspecto de <em>Order Management</em> y coordiné las sesiones de sincronización del equipo, sustentando verbalmente las decisiones técnicas vinculadas a la implementación de la API REST en Java y Spring Boot, la lógica de negocio del servidor y la persistencia de datos en PostgreSQL. Asimismo, en las discusiones técnicas con los integrantes del equipo, expuse con claridad los acuerdos para estructurar los <em>bounded contexts</em> actualizados, explicando la separación de responsabilidades y facilitando la comprensión de los endpoints y los flujos de integración con el frontend. De igual manera, la sustentación de la distribución de tareas en el <em>Aspect Leaders and Collaborators</em> y la revisión conjunta de los avances del repositorio permitieron comunicar de manera estructurada y comprensible los objetivos técnicos del sprint, asegurando el entendimiento común entre todos los participantes.
         <br>
+        <em><b>TB2</b></em><br>
+        En esta entrega final del proyecto WashTrack, las actividades realizadas durante la validación de la solución evidencian el cumplimiento del criterio de comunicación oral efectiva. Durante las entrevistas con los usuarios, participé en la presentación de la landing page y la aplicación web, explicando sus principales funcionalidades mediante un lenguaje claro y adaptado a personas sin conocimientos técnicos. Asimismo, la coordinación con los integrantes del equipo para el desarrollo del Sprint 4 permitió intercambiar ideas, comunicar avances y sustentar las decisiones relacionadas con las funcionalidades finales del sistema. De igual manera, la participación en las reuniones de planificación y colaboración facilitó la organización de responsabilidades y el seguimiento de los objetivos establecidos.
+        <br>
         <em><b></b></em><br>
         <br>
         ...<br>
@@ -506,6 +509,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <br>
         <em><b>AV2</b></em><br>
         La elaboración de la documentación técnica y de gestión asociada al Sprint 3 evidencia el cumplimiento continuo de mi criterio de comunicación escrita efectiva. La redacción y estructuración de las secciones del <em>Sprint Planning 3</em>, la tabla actualizada de <em>Technical Stories</em> y la definición precisa de los <em>bounded contexts</em> orientados al backend (tales como Customer, Laundry Operations, Order Management, Billing & Subscriptions y Pickup) permitieron comunicar de manera clara, rigurosa y estructurada las decisiones de arquitectura y la lógica de servidor adoptadas para WashTrack. Asimismo, la documentación de la implementación de la API REST desarrollada con Java, Spring Boot y la persistencia en PostgreSQL demostró mi capacidad para explicar con precisión aspectos avanzados de ingeniería de software utilizando convenciones estandarizadas, diagramas y mensajes de versión en inglés. La redacción de estas secciones refleja la idoneidad para adaptar el estilo y nivel de detalle según la audiencia objetivo, combinando un lenguaje accesible para la revisión académica con el rigor técnico indispensable para el equipo de desarrollo de TechNova.
+        <br>
+        <em><b>TB2</b></em><br>
+        En esta entrega final, la elaboración de la documentación correspondiente al Sprint 4 y la actualización de los artefactos de gestión del proyecto evidencian el cumplimiento del criterio de comunicación escrita efectiva. Me encargué de redactar y organizar la información del Sprint Planning, registrar los acuerdos y responsabilidades del equipo en las actividades de colaboración y actualizar el tablero Trello para mantener un seguimiento ordenado de las tareas. Asimismo, procuré utilizar una redacción clara y estructurada, adaptando el nivel de detalle según el propósito de cada documento, de manera que tanto los integrantes del equipo como los evaluadores pudieran comprender los avances, las decisiones y los resultados obtenidos durante esta última etapa de WashTrack.
         <br>
         <em><b></b></em><br><br>
         ...<br>
@@ -5395,6 +5401,92 @@ Para este sprint 3 mostraremos nuestras evidencias de colobaracion en el desarro
   <p></p>
 </div>
 
+#### 5.2.4. Sprint 4
+
+En esta sección se documenta y evidencia el cierre del ciclo de desarrollo, validación y despliegue correspondiente al **Sprint 4** del proyecto **WashTrack**, realizado por el equipo **TechNova** para la entrega final del curso de **Desarrollo de Aplicaciones Open Source (1ASI0729)**. Bajo el marco de trabajo ágil **Scrum** y la arquitectura orientada al dominio, este último incremento se enfocó en consolidar la integración completa entre la **Landing Page** (HTML5, CSS3 y JavaScript), la **Web Application** (desarrollada en **Angular** y **TypeScript**) y los **RESTful Web Services** (implementados en **Java** y **Spring Boot** con persistencia en **PostgreSQL**), asegurando la coherencia de los *Bounded Contexts*, la integración con servicios externos y el refinamiento de las funcionalidades priorizadas en el *Product Backlog*.
+
+Asimismo, durante este sprint se culminaron las entrevistas de validación, se finalizaron los videos **About-the-Product** y **About-the-Team**, y se actualizó la **Landing Page** con la información vigente del equipo y las nuevas versiones de los videos. Del mismo modo, se verificó y estabilizó el despliegue en producción para corregir las incidencias detectadas en la entrega previa (**AV2**), cuidando el diseño responsivo (*Responsive Design*), la usabilidad y la consistencia visual de la plataforma[cite: 8, 72]. A continuación, se presentan los artefactos de planificación, la matriz de líderes y colaboradores por aspecto, el **Sprint Backlog 4**, así como las evidencias de desarrollo, ejecución, documentación de servicios, despliegue final y los hallazgos de colaboración del equipo en **GitHub**.
+
+##### 5.2.4.1. Sprint Planning 4
+
+El **Sprint Planning 4** tuvo como finalidad establecer el objetivo del cuarto y último Sprint, organizar las actividades necesarias para consolidar la integración completa entre el frontend web en **Angular** y los servicios RESTful desarrollados en **Java y Spring Boot** de **WashTrack**, así como planificar el cierre de validación, documentación y despliegue final de la plataforma. Para ello, se consideraron los requerimientos pendientes del *Product Backlog* actualizado, los hallazgos de la entrega previa y los *Bounded Contexts* definidos bajo la arquitectura orientada al **Domain-Driven Design - DDD**.
+
+A diferencia del Sprint 3, enfocado en la construcción inicial del backend y la persistencia en **PostgreSQL**, el **Sprint 4** se orienta a la integración integral *end-to-end* de todos los módulos, el refinamiento de la interfaz de usuario, la actualización de los videos **About-the-Product** y **About-the-Team**, y la estabilización del despliegue productivo. El equipo organizó la distribución de tareas asegurando la correcta comunicación mediante API REST y la trazabilidad completa de los flujos funcionales.
+
+**Resumen del Sprint Planning Meeting**
+
+| Elemento | Información |
+| :--- | :--- |
+| **Sprint #** | Sprint 4 |
+| **Date** | 29/11/2026 |
+| **Time** | 4:00 PM |
+| **Location** | Reunión virtual |
+| **Prepared By** | Pérez Vásquez, Ariana Valeria |
+| **Attendees** | Ariana Perez, Adriana Fuentes, Cesar Linares, Jude Hermoza, Enrique Mantilla |
+| **Sprint 3 Review Summary** | Durante el Sprint 3, el equipo implementó y desplegó la primera versión del backend y la API REST de WashTrack en Java y Spring Boot con persistencia en PostgreSQL, estructurando los servicios principales por *Bounded Contexts* y validando sus endpoints. |
+| **Sprint 3 Retrospective Summary** | A partir del trabajo realizado en el Sprint 3, se identificó la necesidad de completar la integración total entre el frontend en Angular y todos los endpoints del backend, además de corregir observaciones visuales y actualizar los entregables audiovisuales y de validación. Para este cuarto sprint, se acordó priorizar la integración *end-to-end*, las pruebas funcionales y la estabilización del despliegue final. |
+| **Sprint 4 Goal** | Consolidar la integración completa entre el frontend en Angular y los servicios RESTful en Java y Spring Boot de WashTrack, abarcando los *Bounded Contexts*, culminar las entrevistas de validación, actualizar la Landing Page y los videos del producto y del equipo, y estabilizar el despliegue final en producción. |
+| **Sprint 4 Velocity** | 34 Story Points |
+| **Sum of Story Points** | 34 Story Points |
+
+##### User Stories seleccionadas
+
+Para el Sprint 4 se seleccionaron las User Stories correspondientes a las funcionalidades y seguimiento de <b>WachTrack</b>
+
+| User Story ID | Título | Propósito dentro del Sprint 4 |
+| :--- | :--- | :--- |
+| **US-010** | Solicitar recojo de prendas a domicilio | Implementar la lógica y endpoints para que el cliente registre solicitudes de recojo indicando dirección, fecha, franja horaria y genere un código de seguimiento. |
+| **US-021** | Aceptar solicitudes de recojo | Desarrollar la lógica en el servidor para aceptar solicitudes de recojo pendientes, asignar conductor, actualizar el estado a *"En Ruta"* y notificar al cliente. |
+| **US-022** | Enviar delivery | Implementar el flujo de despacho a domicilio asignando repartidor disponible, actualizando el estado a *"En Ruta"* y notificando al cliente. |
+| **US-023** | Registrar conductores | Exponer servicios para registrar y validar conductores (evitando teléfonos duplicados) y habilitarlos para recojos y entregas. |
+| **US-016** | Realizar pago digital de un pedido | Integrar el registro y validación de pagos digitales asociados a un pedido, actualizando su estado de cobranza y generando comprobante. |
+| **US-019** | Consultar historial de pagos | Implementar consultas y filtros por periodo para que el propietario revise los pagos registrados y su estado. |
+| **US-018** | Configurar tipos de servicio y precios | Permitir el registro y actualización de servicios y precios vigentes sin alterar órdenes ya creadas. |
+| **US-024** | Reajuste de precio | Soportar el reajuste de tarifas tras la revisión de prendas y notificar al cliente el monto final actualizado. |
+| **US-025** | Cambiar precio de ropa por kilo | Actualizar la tarifa por kilo para nuevos pedidos con validación ante montos inválidos o vacíos. |
+| **US-026** | Añadir servicio de prenda especial | Registrar nuevos servicios de prendas especiales evitando duplicados y mostrándolos al crear pedidos. |
+| **US-017** | Gestionar planes de suscripción de la lavandería | Administrar cambios de plan, renovación y alertas de vencimiento de la suscripción del negocio. |
+| **US-012** | Consultar métricas operativas | Exponer cálculos de volumen de pedidos, ingresos por periodo y agrupación de órdenes según estado para el dashboard/reportes. |
+| **US-028** | Exportar pedidos en Excel | Generar y descargar reportes en Excel de los pedidos filtrados por periodo con manejo de periodos sin registros. |
+
+##### 5.2.4.2. Aspect Leaders and Collaborators
+
+En esta sección, se establecen los aspectos clave del *Aspect Leaders and Collaborators* correspondiente al Sprint 4 del proyecto **WashTrack**. Se incluye información como los aspectos técnicos identificados para este sprint (desarrollo del backend en Java con Spring Boot para la API REST y lógica de servidores, configuración y persistencia en bases de datos relacionales con PostgreSQL, implementación y diseño de servicios y repositorios de los Bounded Contexts, coordinación y revisión documental, y apoyo en la integración del backend con el frontend y documentación técnica del sprint), los líderes responsables de cada aspecto (**L**) y los colaboradores que apoyan su desarrollo (**C**). A continuación se presenta el resumen de la distribución de roles por aspecto.
+
+| Team Member | Github Username | Coordinación del equipo y revisión de documento | Desarrollo del backend en Java y Spring Boot para la API REST y lógica de servidores | Configuración de la base de datos relacional y persistencia en PostgreSQL | Implementación y diseño de servicios y repositorios de los Bounded Contexts | Apoyo en la integración del backend con el frontend y documentación técnica del sprint |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| **Hermoza, Jude** | JvnnDev | C | C | L | C | C |
+| **Mantilla, Enrique** | enrique-mantilla | C | L | C | C | C |
+| **Perez, Ariana** | ArianaPerez34 | L | L | C | L | C |
+| **Ramos, Adriana** | adriana832 | C | C | L | C | L |
+| **Linares, Cesar** | Cesar-Linares | C | L | C | C | C |
+
+##### 5.2.4.3. Sprint Backlog 4
+
+En esta sección se detalla el **Sprint Backlog 4** del proyecto **WashTrack** (desarrollado por el equipo **DevTech**), derivado de las *User Stories* seleccionadas para este sprint (`US-010`, `US-021`, `US-022`, `US-023`, `US-016`, `US-019`, `US-018`, `US-024`, `US-025`, `US-026`, `US-017`, `US-012` y `US-028`) y sincronizado con el tablero de Trello del equipo.
+
+<div align="center">
+  <img src="assets/Trello4.png" alt="Tablero de Trello Sprint Backlog 4" width="800">
+  <p><em>Imagen del tablero de Trello correspondiente al Sprint Backlog 4</em></p>
+  <p><strong>Enlace al tablero:</strong> <a href="https://trello.com/b/WsK12od1/sprint-backlog-4">https://trello.com/b/WsK12od1/sprint-backlog-4</a></p>
+</div>
+
+| Story ID | Story Title | Task ID | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
+| :--- | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
+| US-010 | Solicitar recojo de prendas a domicilio | ET47 | Endpoints para solicitar recojo a domicilio | Diseñar y exponer los endpoints REST para solicitar recojo a domicilio registrando dirección, fecha, franja horaria y código de seguimiento. | 5 | Ramos Fuentes Rivera, Adriana Nicole | In Progress |
+| US-021 | Aceptar solicitudes de recojo | ET48 | Aceptación de solicitudes de recojo y asignación | Implementar la lógica de aceptación de solicitudes de recojo pendientes, asignación de conductor, cambio de estado a *"En Ruta"* y notificación al cliente. | 5 | Ramos Fuentes Rivera, Adriana Nicole | In Review |
+| US-022 | Enviar delivery | ET49 | Flujo de despacho y envío a domicilio | Desarrollar el flujo de envío a domicilio con asignación de repartidor disponible, actualización de estado a *"En Ruta"* y notificación al cliente. | 5 | Ramos Fuentes Rivera, Adriana Nicole | To Do |
+| US-023 | Registrar conductores | ET50 | Registro y validación de conductores | Implementar el servicio de registro y validación de conductores evitando teléfonos duplicados y habilitándolos para recojos y entregas. | 4 | Ramos Fuentes Rivera, Adriana Nicole | To Do |
+| US-016 | Realizar pago digital de un pedido | ET51 | Registro y validación de pagos digitales | Implementar el registro y validación de pagos digitales vinculados a pedidos, actualización del estado de cobranza y emisión de comprobante. | 6 | Perez Vasquez, Ariana Valeria | In Progress |
+| US-019 | Consultar historial de pagos | ET52 | Consultas y filtros de historial de pagos | Crear las consultas y filtros por periodo en el backend para consultar el historial de pagos registrados y su estado. | 4 | Perez Vasquez, Ariana Valeria | To Do |
+| US-017 | Gestionar planes de suscripción de la lavandería | ET53 | Gestión de planes de suscripción | Implementar la administración de planes de suscripción de la lavandería, cambio de plan, renovación y alertas de vencimiento. | 5 | Perez Vasquez, Ariana Valeria | To Do |
+| US-018 | Configurar tipos de servicio y precios | ET54 | Configuración de tipos de servicio y precios | Permitir el registro y actualización de tipos de servicio y precios vigentes sin alterar las órdenes ya registradas en el sistema. | 5 | Perez Vasquez, Ariana Valeria | In Progress |
+| US-024 | Reajuste de precio | ET55 | Reajuste de tarifas tras revisión de prendas | Implementar la lógica de reajuste de precios tras la revisión de prendas y la notificación del monto final actualizado al cliente. | 4 | Perez Vasquez, Ariana Valeria | To Do |
+| US-025 | Cambiar precio de ropa por kilo | ET56 | Actualización de tarifa de ropa por kilo | Desarrollar la actualización de la tarifa por kilo para nuevos pedidos con validación ante montos inválidos o vacíos. | 4 | Perez Vasquez, Ariana Valeria | To Do |
+| US-026 | Añadir servicio de prenda especial | ET57 | Registro de servicios de prendas especiales | Implementar el registro de nuevos servicios de prendas especiales evitando duplicados y habilitándolos en la creación de pedidos. | 4 | Perez Vasquez, Ariana Valeria | Done |
+| US-012 | Consultar métricas operativas | ET58 | Cálculo y consulta de métricas operativas | Implementar los servicios de cálculo y consulta de métricas operativas (volumen de pedidos, ingresos por periodo y agrupación por estados). | 5 | Hermoza Quispe, Jude | In Review |
+| US-028 | Exportar pedidos en Excel | ET59 | Exportación de pedidos filtrados en Excel | Desarrollar la generación y descarga de reportes en formato Excel de pedidos filtrados por periodo con manejo de periodos sin registros. | 5 | Hermoza Quispe, Jude | To Do |
+| US-010 / US-016 / US-028 | Verificación integral de flujos del Sprint 4 | ET60 | Pruebas de integración y persistencia PostgreSQL | Ejecutar pruebas de integración de endpoints REST, validación de persistencia en PostgreSQL y verificación de flujos del Sprint 4. | 6 | Mantilla Maldonado, Enrique Manuel | Done |
 
 ### 5.3. Validation Interviews
 
@@ -5903,17 +5995,17 @@ Link del video: [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202018427_up
 ---
 ## Conclusiones
 
-A partir del desarrollo del proyecto **WashTrack** por parte de la startup **TechNova**, se logró avanzar de manera estructurada desde la identificación de las necesidades reales del mercado —tales como la alta carga operativa y la falta de transparencia reportada por usuarios en entrevistas clave— hasta la implementación integral del producto, abarcando tanto el diseño de la interfaz como el desarrollo del backend en Java con Spring Boot y PostgreSQL. El proceso integró con éxito el levantamiento de requisitos, el diseño de la experiencia de usuario, la arquitectura orientada a dominios (DDD) mediante bounded contexts, la gestión rigurosa de control de versiones y el despliegue iterativo, asegurando una conexión directa entre los problemas detectados y la solución digital propuesta.
+A partir del desarrollo del proyecto **WashTrack** por parte del equipo estudiantil **TechNova**, se consolidó una evolución continua desde la identificación de las necesidades reales del mercado —como la alta carga operativa, la falta de transparencia en el seguimiento de prendas y las dificultades de coordinación logística para usuarios con agendas exigentes— hasta la implementación y validación de funcionalidades avanzadas en el **Sprint 4**, abarcando logística de recojos y entregas, pagos digitales, gestión de suscripciones, configuración dinámica de tarifas/servicios, métricas operativas y exportación de reportes en Excel sobre un backend en **Java con Spring Boot** y **PostgreSQL**. El proceso integró de forma coherente el levantamiento de requisitos, las entrevistas de validación, el diseño de experiencia de usuario, la arquitectura orientada a dominios (DDD) mediante *bounded contexts*, la gestión estructurada de ramas y commits en Git/GitHub y el seguimiento iterativo del trabajo en Trello.
 
-- **En relación con los Problem Statements:** Se abordaron y delimitaron deficiencias críticas en la gestión tradicional de lavanderías, tales como la desconfianza por la pérdida o daño de prendas, la opacidad en el seguimiento del estado del servicio, y la complejidad en la coordinación de entregas para usuarios con agendas ajustadas entre el estudio y el trabajo. Frente a esto, WashTrack establece una solución orientada a automatizar y centralizar la administración de pedidos, mejorando la comunicación y la experiencia entre los clientes y los proveedores.
+- **En relación con los Problem Statements:** Se abordaron y acotaron problemas críticos de la gestión tradicional de lavanderías, como la incertidumbre ante el estado del pedido, la desconfianza por el manejo o pérdida de prendas, la rigidez en la actualización de tarifas y la falta de reportes consolidados o coordinación ágil de recojos y entregas. Con las incorporaciones del Sprint 4, **WashTrack** amplía su propuesta más allá del seguimiento básico para cubrir la solicitud y asignación de recojos/envíos a domicilio, el registro y validación de conductores, el reajuste transparente de precios tras revisión de prendas y la consulta de métricas y exportaciones por periodo.
 
-- **Respecto a los Assumptions:** Los supuestos planteados inicialmente en el proceso de Lean UX fueron contrastados frente al comportamiento y feedback real de los segmentos de usuarios mediante entrevistas iterativas de validación. Esto permitió comprobar la necesidad imperativa de contar con trazabilidad en tiempo real y canales digitales ágiles, ajustando las hipótesis y prioridades de desarrollo a requerimientos genuinos del mercado.
+- **Respecto a los Assumptions:** Los supuestos iniciales de Lean UX fueron contrastados de manera iterativa mediante entrevistas de validación con usuarios y pruebas de los flujos construidos, confirmando que los clientes valoran la trazabilidad del servicio, la claridad de la interfaz y la agilidad operativa, mientras que los negocios requieren control tarifario sin alterar órdenes históricas, pagos digitales trazables y reportes accionables. Contrastar estos supuestos frente al avance del Sprint 4 permitió priorizar funcionalidades de alto impacto operativo y depurar o posponer ajustes que no agregaban valor inmediato al alcance del sprint.
 
-- **En cuanto a los Hypotheses Statements:** Las hipótesis formuladas sobre el seguimiento digital de los pedidos, la optimización de la gestión de lavandería y la interacción centralizada se materializaron de forma concreta en los primeros módulos y características funcionales de la solución. Esto incluye el desarrollo del backend en Java y Spring Boot orientado a servicios RESTful, la persistencia en bases de datos relacionales con PostgreSQL y la estructuración de servicios por *bounded contexts* (*Customer, Order Management, Laundry Operations, Billing & Subscriptions y Delivery*), sentando una base técnica robusta para la integración completa del sistema.
+- **En cuanto a los Hypotheses Statements:** Las hipótesis vinculadas a la digitalización del ciclo de vida del pedido, la gestión financiera y de suscripciones, la logística de recojo/entrega y el monitoreo operativo se materializaron en servicios RESTful implementados en **Java y Spring Boot** con persistencia en **PostgreSQL**, articulados en torno a los *bounded contexts* del sistema (incluyendo *Pickups & Deliveries*, *Billing & Subscriptions*, *Order Management / Catalog* y *Reporting & Dashboard*, además de la verificación integral de flujos y persistencia). Esto permitió avanzar desde la estructura base del sistema hacia reglas de negocio más exigentes, como la prevención de duplicados, la validación de montos y teléfonos, la preservación de tarifas históricas y la exportación filtrada por periodo.
 
-- **Criterios de éxito definidos mediante Lean UX:** La primera versión desarrollada permitió comprobar la sólida comprensión de la propuesta de valor a través de la *Landing Page* y los prototipos evaluados, donde los usuarios destacaron positivamente la claridad de la interfaz, la colorimetría y la fluidez general. No obstante, se concluye que los indicadores cuantitativos de retención, usabilidad y conversión requerirán ser evaluados y medidos en profundidad conforme se consolide la integración completa del *Frontend* con la nueva capa de servicios del servidor.
+- **Criterios de éxito definidos mediante Lean UX:** La validación cualitativa a través de la *Landing Page*, las entrevistas y las revisiones funcionales confirmó una buena comprensión de la propuesta de valor y una recepción favorable de la claridad visual y la estructura de la plataforma. Asimismo, el seguimiento del **Sprint 4** mediante el tablero de Trello (`To Do`, `In Progress`, `In Review` y `Done`), la revisión de *bounded contexts*, la verificación de despliegues y el material audiovisual de presentación (*About the Product* y *About the Team*) evidencian una mayor madurez operativa del producto, quedando como siguiente paso medir en producción el comportamiento cuantitativo de adopción, conversión y retención a medida que se consolide la integración integral del sistema.
 
-- **Implementación, Validación y Despliegue:** Se consolidó un entorno técnico y colaborativo robusto aplicando flujos de trabajo estructurados en Git y GitHub (`feature -> develop -> main`), buenas prácticas de versionamiento, convenciones de mensajes de confirmación y el despliegue exitoso de las iteraciones de la plataforma, garantizando la alta disponibilidad, accesibilidad y visibilidad continua del producto del equipo TechNova.
+- **Implementación, Validación y Despliegue:** Se fortaleció la disciplina técnica y colaborativa del equipo **DevTech** mediante flujos de trabajo organizados en Git y GitHub (ramas dedicadas como `feature/Sprint4`, convenciones de *commits* y revisión de cambios), la actualización continua de la documentación en el repositorio y la coordinación de responsabilidades y pruebas de integración sobre **PostgreSQL**. Este enfoque iterativo ha permitido mantener la trazabilidad entre las historias de usuario, las tareas del *Sprint Backlog 4* en Trello y el código desarrollado, asegurando una base sólida y mantenible para las siguientes etapas de evolución y despliegue de **WashTrack**.
 ---
 
 ## Video About the Team
@@ -5936,12 +6028,12 @@ Link del video (Youtube): [https://youtu.be/LY-cJajUz8s](https://youtu.be/LY-cJa
 ---
 ## Recomendaciones
 
-Como parte de los siguientes pasos en el **Roadmap** de los productos digitales que integran el modelo de negocio de **WashTrack** y la startup **TechNova**, se recomienda:
+Como parte de los siguientes pasos en el **Roadmap** de los productos digitales que integran el modelo de negocio de **WashTrack** y la startup **TechNova**, y tras el avance alcanzado en el **Sprint 4**, se recomienda:
 
-1. **Evolución y Consolidación del Backend y la RESTful API:** Profundizar en la implementación y pruebas de integración de los servicios del servidor desarrollados en Java y Spring Boot (conectados a PostgreSQL), asegurando una correcta estructuración por *bounded contexts* (*Customer, Order Management, Laundry Operations, Billing & Subscriptions y Delivery*) para robustecer la lógica de negocio.
-2. **Integración Completa del Frontend con el Servidor:** Consolidar la conexión entre la interfaz web del cliente y los servicios expuestos por la API REST, garantizando la sincronización en tiempo real para el seguimiento de prendas, la visualización de recibos y la gestión de pedidos.
-3. **Optimización del Módulo Operativo para Proveedores:** Ampliar y afinar las funcionalidades destinadas a los administradores de lavanderías y repartidores, facilitando el control de estados, el pesaje de prendas, los reajustes de precios y la asignación eficiente de recojos a domicilio.
-4. **Validación Continua con Usuarios y Métricas Lean UX:** Mantener un ciclo iterativo de pruebas de usabilidad con los segmentos objetivo (tanto clientes como lavanderías independientes). Los resultados y la retroalimentación obtenida deberán emplearse para reevaluar los *Assumptions* y *Hypotheses Statements*, medir cuantitativamente los criterios de éxito y refinar la priorización del *Product Backlog* en las siguientes fases del proyecto.
+1. **Evolución y Consolidación del Backend y la RESTful API:** Profundizar en la implementación y pruebas de integración de los servicios del servidor desarrollados en **Java y Spring Boot** (conectados a **PostgreSQL**), asegurando una correcta estructuración por *bounded contexts* (*Customer, Order Management, Laundry Operations, Billing & Subscriptions, Delivery*, así como los flujos de recojos/entregas, pagos/suscripciones, gestión tarifaria y reportes/métricas) para robustecer la lógica de negocio y la integridad de datos.
+2. **Integración Completa del Frontend con el Servidor:** Consolidar la conexión entre la interfaz web del cliente y los servicios expuestos por la API REST, garantizando la sincronización para el seguimiento de prendas, la gestión de recojos y envíos, el registro de pagos digitales, la consulta de métricas y la exportación de reportes en Excel.
+3. **Optimización del Módulo Operativo para Proveedores y Logística:** Ampliar y afinar las funcionalidades destinadas a los administradores de lavanderías y conductores/repartidores, facilitando el control de estados, la configuración de precios y prendas especiales, los reajustes de tarifas tras revisión de prendas, la gestión de planes de suscripción y la asignación eficiente de recojos y entregas a domicilio.
+4. **Validación Continua con Usuarios y Métricas Lean UX:** Mantener un ciclo iterativo de entrevistas y pruebas de usabilidad con los segmentos objetivo (tanto clientes como lavanderías independientes), apoyándose en el seguimiento estructurado del *Product Backlog* y los tableros de sprint. Los resultados y la retroalimentación obtenida deberán emplearse para reevaluar los *Assumptions* y *Hypotheses Statements*, medir cuantitativamente los criterios de éxito y refinar la priorización en las siguientes fases del proyecto.
 
 ---
 
