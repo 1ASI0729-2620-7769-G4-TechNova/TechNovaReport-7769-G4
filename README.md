@@ -5461,7 +5461,32 @@ En esta sección, se establecen los aspectos clave del *Aspect Leaders and Colla
 | **Ramos, Adriana** | adriana832 | C | C | L | C | L |
 | **Linares, Cesar** | Cesar-Linares | C | L | C | C | C |
 
+##### 5.2.4.3. Sprint Backlog 4
 
+En esta sección se detalla el **Sprint Backlog 4** del proyecto **WashTrack** (desarrollado por el equipo **DevTech**), derivado de las *User Stories* seleccionadas para este sprint (`US-010`, `US-021`, `US-022`, `US-023`, `US-016`, `US-019`, `US-018`, `US-024`, `US-025`, `US-026`, `US-017`, `US-012` y `US-028`) y sincronizado con el tablero de Trello del equipo.
+
+<div align="center">
+  <img src="assets/Trello4.png" alt="Tablero de Trello Sprint Backlog 4" width="800">
+  <p><em>Imagen del tablero de Trello correspondiente al Sprint Backlog 4</em></p>
+  <p><strong>Enlace al tablero:</strong> <a href="https://trello.com/b/WsK12od1/sprint-backlog-4">https://trello.com/b/WsK12od1/sprint-backlog-4</a></p>
+</div>
+
+| Story ID | Story Title | Task ID | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
+| :--- | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
+| US-010 | Solicitar recojo de prendas a domicilio | ET47 | Endpoints para solicitar recojo a domicilio | Diseñar y exponer los endpoints REST para solicitar recojo a domicilio registrando dirección, fecha, franja horaria y código de seguimiento. | 5 | Ramos Fuentes Rivera, Adriana Nicole | In Progress |
+| US-021 | Aceptar solicitudes de recojo | ET48 | Aceptación de solicitudes de recojo y asignación | Implementar la lógica de aceptación de solicitudes de recojo pendientes, asignación de conductor, cambio de estado a *"En Ruta"* y notificación al cliente. | 5 | Ramos Fuentes Rivera, Adriana Nicole | In Review |
+| US-022 | Enviar delivery | ET49 | Flujo de despacho y envío a domicilio | Desarrollar el flujo de envío a domicilio con asignación de repartidor disponible, actualización de estado a *"En Ruta"* y notificación al cliente. | 5 | Ramos Fuentes Rivera, Adriana Nicole | To Do |
+| US-023 | Registrar conductores | ET50 | Registro y validación de conductores | Implementar el servicio de registro y validación de conductores evitando teléfonos duplicados y habilitándolos para recojos y entregas. | 4 | Ramos Fuentes Rivera, Adriana Nicole | To Do |
+| US-016 | Realizar pago digital de un pedido | ET51 | Registro y validación de pagos digitales | Implementar el registro y validación de pagos digitales vinculados a pedidos, actualización del estado de cobranza y emisión de comprobante. | 6 | Perez Vasquez, Ariana Valeria | In Progress |
+| US-019 | Consultar historial de pagos | ET52 | Consultas y filtros de historial de pagos | Crear las consultas y filtros por periodo en el backend para consultar el historial de pagos registrados y su estado. | 4 | Perez Vasquez, Ariana Valeria | To Do |
+| US-017 | Gestionar planes de suscripción de la lavandería | ET53 | Gestión de planes de suscripción | Implementar la administración de planes de suscripción de la lavandería, cambio de plan, renovación y alertas de vencimiento. | 5 | Perez Vasquez, Ariana Valeria | To Do |
+| US-018 | Configurar tipos de servicio y precios | ET54 | Configuración de tipos de servicio y precios | Permitir el registro y actualización de tipos de servicio y precios vigentes sin alterar las órdenes ya registradas en el sistema. | 5 | Perez Vasquez, Ariana Valeria | In Progress |
+| US-024 | Reajuste de precio | ET55 | Reajuste de tarifas tras revisión de prendas | Implementar la lógica de reajuste de precios tras la revisión de prendas y la notificación del monto final actualizado al cliente. | 4 | Perez Vasquez, Ariana Valeria | To Do |
+| US-025 | Cambiar precio de ropa por kilo | ET56 | Actualización de tarifa de ropa por kilo | Desarrollar la actualización de la tarifa por kilo para nuevos pedidos con validación ante montos inválidos o vacíos. | 4 | Perez Vasquez, Ariana Valeria | To Do |
+| US-026 | Añadir servicio de prenda especial | ET57 | Registro de servicios de prendas especiales | Implementar el registro de nuevos servicios de prendas especiales evitando duplicados y habilitándolos en la creación de pedidos. | 4 | Perez Vasquez, Ariana Valeria | Done |
+| US-012 | Consultar métricas operativas | ET58 | Cálculo y consulta de métricas operativas | Implementar los servicios de cálculo y consulta de métricas operativas (volumen de pedidos, ingresos por periodo y agrupación por estados). | 5 | Hermoza Quispe, Jude | In Review |
+| US-028 | Exportar pedidos en Excel | ET59 | Exportación de pedidos filtrados en Excel | Desarrollar la generación y descarga de reportes en formato Excel de pedidos filtrados por periodo con manejo de periodos sin registros. | 5 | Hermoza Quispe, Jude | To Do |
+| US-010 / US-016 / US-028 | Verificación integral de flujos del Sprint 4 | ET60 | Pruebas de integración y persistencia PostgreSQL | Ejecutar pruebas de integración de endpoints REST, validación de persistencia en PostgreSQL y verificación de flujos del Sprint 4. | 6 | Mantilla Maldonado, Enrique Manuel | Done |
 
 ### 5.3. Validation Interviews
 
