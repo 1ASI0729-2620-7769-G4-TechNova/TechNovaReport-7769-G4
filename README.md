@@ -5411,7 +5411,25 @@ Asimismo, durante este sprint se culminaron las entrevistas de validación, se f
 
 ##### 5.2.1.1. Sprint Planning 4
 
+El **Sprint Planning 4** tuvo como finalidad establecer el objetivo del cuarto y último Sprint, organizar las actividades necesarias para consolidar la integración completa entre el frontend web en **Angular** y los servicios RESTful desarrollados en **Java y Spring Boot** de **WashTrack**, así como planificar el cierre de validación, documentación y despliegue final de la plataforma. Para ello, se consideraron los requerimientos pendientes del *Product Backlog* actualizado, los hallazgos de la entrega previa y los *Bounded Contexts* definidos bajo la arquitectura orientada al **Domain-Driven Design - DDD**.
 
+A diferencia del Sprint 3, enfocado en la construcción inicial del backend y la persistencia en **PostgreSQL**, el **Sprint 4** se orienta a la integración integral *end-to-end* de todos los módulos, el refinamiento de la interfaz de usuario, la actualización de los videos **About-the-Product** y **About-the-Team**, y la estabilización del despliegue productivo. El equipo organizó la distribución de tareas asegurando la correcta comunicación mediante API REST y la trazabilidad completa de los flujos funcionales.
+
+**Resumen del Sprint Planning Meeting**
+
+| Elemento | Información |
+| :--- | :--- |
+| **Sprint #** | Sprint 4 |
+| **Date** | 29/11/2026 |
+| **Time** | 4:00 PM |
+| **Location** | Reunión virtual |
+| **Prepared By** | Pérez Vásquez, Ariana Valeria |
+| **Attendees** | Ariana Perez, Adriana Fuentes, Cesar Linares, Jude Hermoza, Enrique Mantilla |
+| **Sprint 3 Review Summary** | Durante el Sprint 3, el equipo implementó y desplegó la primera versión del backend y la API REST de WashTrack en Java y Spring Boot con persistencia en PostgreSQL, estructurando los servicios principales por *Bounded Contexts* y validando sus endpoints. |
+| **Sprint 3 Retrospective Summary** | A partir del trabajo realizado en el Sprint 3, se identificó la necesidad de completar la integración total entre el frontend en Angular y todos los endpoints del backend, además de corregir observaciones visuales y actualizar los entregables audiovisuales y de validación. Para este cuarto sprint, se acordó priorizar la integración *end-to-end*, las pruebas funcionales y la estabilización del despliegue final. |
+| **Sprint 4 Goal** | Consolidar la integración completa entre el frontend en Angular y los servicios RESTful en Java y Spring Boot de WashTrack, abarcando los *Bounded Contexts*, culminar las entrevistas de validación, actualizar la Landing Page y los videos del producto y del equipo, y estabilizar el despliegue final en producción. |
+| **Sprint 4 Velocity** | 34 Story Points |
+| **Sum of Story Points** | 34 Story Points |
 
 
 ### 5.3. Validation Interviews
