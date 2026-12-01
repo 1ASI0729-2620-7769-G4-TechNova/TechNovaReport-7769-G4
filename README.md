@@ -5431,6 +5431,25 @@ A diferencia del Sprint 3, enfocado en la construcción inicial del backend y la
 | **Sprint 4 Velocity** | 34 Story Points |
 | **Sum of Story Points** | 34 Story Points |
 
+##### User Stories seleccionadas
+
+Para el Sprint 4 se seleccionaron las User Stories correspondientes a las funcionalidades y seguimiento de <b>WachTrack</b>
+
+| User Story ID | Título | Propósito dentro del Sprint 4 |
+| :--- | :--- | :--- |
+| **US-010** | Solicitar recojo de prendas a domicilio | Implementar la lógica y endpoints para que el cliente registre solicitudes de recojo indicando dirección, fecha, franja horaria y genere un código de seguimiento. |
+| **US-021** | Aceptar solicitudes de recojo | Desarrollar la lógica en el servidor para aceptar solicitudes de recojo pendientes, asignar conductor, actualizar el estado a *"En Ruta"* y notificar al cliente. |
+| **US-022** | Enviar delivery | Implementar el flujo de despacho a domicilio asignando repartidor disponible, actualizando el estado a *"En Ruta"* y notificando al cliente. |
+| **US-023** | Registrar conductores | Exponer servicios para registrar y validar conductores (evitando teléfonos duplicados) y habilitarlos para recojos y entregas. |
+| **US-016** | Realizar pago digital de un pedido | Integrar el registro y validación de pagos digitales asociados a un pedido, actualizando su estado de cobranza y generando comprobante. |
+| **US-019** | Consultar historial de pagos | Implementar consultas y filtros por periodo para que el propietario revise los pagos registrados y su estado. |
+| **US-018** | Configurar tipos de servicio y precios | Permitir el registro y actualización de servicios y precios vigentes sin alterar órdenes ya creadas. |
+| **US-024** | Reajuste de precio | Soportar el reajuste de tarifas tras la revisión de prendas y notificar al cliente el monto final actualizado. |
+| **US-025** | Cambiar precio de ropa por kilo | Actualizar la tarifa por kilo para nuevos pedidos con validación ante montos inválidos o vacíos. |
+| **US-026** | Añadir servicio de prenda especial | Registrar nuevos servicios de prendas especiales evitando duplicados y mostrándolos al crear pedidos. |
+| **US-017** | Gestionar planes de suscripción de la lavandería | Administrar cambios de plan, renovación y alertas de vencimiento de la suscripción del negocio. |
+| **US-012** | Consultar métricas operativas | Exponer cálculos de volumen de pedidos, ingresos por periodo y agrupación de órdenes según estado para el dashboard/reportes. |
+| **US-028** | Exportar pedidos en Excel | Generar y descargar reportes en Excel de los pedidos filtrados por periodo con manejo de periodos sin registros. |
 
 ### 5.3. Validation Interviews
 
