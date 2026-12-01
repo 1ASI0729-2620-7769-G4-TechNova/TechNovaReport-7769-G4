@@ -5401,6 +5401,18 @@ Para este sprint 3 mostraremos nuestras evidencias de colobaracion en el desarro
   <p></p>
 </div>
 
+#### 5.2.1. Sprint 4
+
+### 5.2.4. Sprint 4
+
+En esta sección se documenta y evidencia el cierre del ciclo de desarrollo, validación y despliegue correspondiente al **Sprint 4** del proyecto **WashTrack**, realizado por el equipo **TechNova** para la entrega final del curso de **Desarrollo de Aplicaciones Open Source (1ASI0729)**. Bajo el marco de trabajo ágil **Scrum** y la arquitectura orientada al dominio, este último incremento se enfocó en consolidar la integración completa entre la **Landing Page** (HTML5, CSS3 y JavaScript), la **Web Application** (desarrollada en **Angular** y **TypeScript**) y los **RESTful Web Services** (implementados en **Java** y **Spring Boot** con persistencia en **PostgreSQL**), asegurando la coherencia de los *Bounded Contexts*, la integración con servicios externos y el refinamiento de las funcionalidades priorizadas en el *Product Backlog*.
+
+Asimismo, durante este sprint se culminaron las entrevistas de validación, se finalizaron los videos **About-the-Product** y **About-the-Team**, y se actualizó la **Landing Page** con la información vigente del equipo y las nuevas versiones de los videos. Del mismo modo, se verificó y estabilizó el despliegue en producción para corregir las incidencias detectadas en la entrega previa (**AV2**), cuidando el diseño responsivo (*Responsive Design*), la usabilidad y la consistencia visual de la plataforma[cite: 8, 72]. A continuación, se presentan los artefactos de planificación, la matriz de líderes y colaboradores por aspecto, el **Sprint Backlog 4**, así como las evidencias de desarrollo, ejecución, documentación de servicios, despliegue final y los hallazgos de colaboración del equipo en **GitHub**.
+
+##### 5.2.1.1. Sprint Planning 4
+
+
+
 
 ### 5.3. Validation Interviews
 
